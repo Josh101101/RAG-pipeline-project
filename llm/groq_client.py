@@ -1,10 +1,10 @@
 import os
 from groq import Groq
-
+load_dotenv()
 
 class GroqLLM:
     def __init__(self, model="llama-3.1-8b-instant"):
-        self.client = Groq(api_key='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')
+        self.client = Groq(api_key=os.getenv("GROQ_API_KEY"))
         self.model = model
 
     def generate(self, prompt):
