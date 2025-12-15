@@ -1,0 +1,4 @@
+groq
+transformers
+sentence-transformers
+faiss-cpu
