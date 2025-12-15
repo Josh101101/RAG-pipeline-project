@@ -14,9 +14,7 @@ class FAISSVectorStore:
         self.metadata.extend(metadatas)
 
     def search(self, query_embedding, top_k=5):
-        """
-        Returns top_k most similar chunks
-        """
+        
         scores, indices = self.index.search(query_embedding, top_k)
 
         results = []
